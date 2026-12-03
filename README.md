@@ -1,105 +1,67 @@
-<h1 align="center">Hi 👋, I'm Guilherme Tosi</h1>
-<h3 align="center">
-Backend Software Engineer • Data Engineering • AI Research (Academic)
-</h3>
+<h1>Guilherme Tosi</h1>
 
-<p align="center">
-  <a href="https://github.com/tosi-eu" target="_blank">
-    <img 
-      src="https://svg-banners.vercel.app/api?type=typeWriter&text1=print(%22Hi,%20hope%20you%20enjoy%20my%20profile!%22)%20💻&width=900&height=65" 
-      width="700"
-    />
-  </a>
-</p>
+Founder & CEO of **[Stokio Hub](https://www.stokiohub.com)** · Software Engineer at **[CUB](https://github.com/cub-com-br)** · Information Systems at **USP (ICMC)**, São Carlos
+
+I build software for care. At Stokio I lead product and write most of the code: a platform that runs pharmacy, nursing, residents and stock for long-term care facilities (ILPIs) in Brazil, plus a version for families who care for someone at home.
+
+[Website](https://www.stokiohub.com) · [LinkedIn](https://linkedin.com/in/guitosi) · [Resume](https://drive.google.com/file/d/1ddO6kWIdKy1OX7eIsGFAb9Fj2ItMLRwu/view) · galdiniguilherme@usp.br
 
 ---
 
-### 👨‍💻 About me
+<table>
+<tr>
+<td valign="top" width="50%">
 
-- 🎓 **Computer Science undergraduate at USP (ICMC)**
-- 🔬 Undergraduate researcher in **Artificial Intelligence**, with focus on models and code analysis
-- 💼 **Software Engineer at CUB**, working mainly with **backend, data pipelines and analytics**
-- 🧠 Strong interest in **software architecture, clean code, and system design**
-- 🤝 Pragmatic about AI: I care more about **where it actually adds value**
+### Building at Stokio Hub
 
----
+**Stokio Care** · operations and clinical care for ILPIs
+Multi-tenant SaaS with each facility isolated by Postgres row-level security, granular permissions and audit trail on every sensitive action.
 
-### 🔭 Current work & interests
+**Stokio Home** · the same care routine for families at home
 
-- Backend development (Node.js / Python)
-- Data Engineering & BI (ETL, analytics, dashboards)
-- Software architecture & engineering best practices
-- AI applied to:
-  - Code inspection
-  - Security-by-design
-  - Test automation
+**Services around the core**
+- Fiscal API that issues Brazilian service invoices (NFS-e)
+- Medicine price search across pharmacy sources, with caching and audit
+- Payment gateway in front of Mercado Pago (Pix, boleto, card, subscriptions)
+- Ops panel, design system and component library
 
----
+`NestJS` `Prisma` `PostgreSQL` `Next.js` `Redis` `Temporal` `Docker` `Traefik`
 
-### 🌱 Currently learning
+</td>
+<td valign="top" width="50%">
 
-- **Data Engineering & BI**
-- **Advanced Backend Architecture**
-- **Applied AI for Software Engineering**
+### Engineering at CUB
 
----
+Backend, data pipelines and analytics: ETL, BI and the services behind dashboards.
 
-### 📂 Projects
+### Research at USP
 
-- 👨‍💻 Some academic and personal projects:  
-  👉 https://tosi-eu.github.io/Fullstack/DevWeb/trab/
+Undergraduate research in AI applied to software engineering: code analysis, security by design and test automation.
 
----
+### What I care about
 
-### 📫 Contact
+- Software that a non-technical person can use on a night shift
+- Boring, reliable infrastructure: one VPS, signed deploys, nothing that depends on CI to be green
+- AI where it actually saves someone time
 
-- ✉️ Email: **galdiniguilherme@usp.br**
-- 💼 LinkedIn: https://linkedin.com/in/guitosi
-- 📄 Resume:  
-  👉 https://drive.google.com/file/d/1ddO6kWIdKy1OX7eIsGFAb9Fj2ItMLRwu/view
+</td>
+</tr>
+</table>
 
 ---
 
-### ⚡ Fun fact
+### Stack
 
-> I got into Computer Science thinking I’d start building a *League of Legends killer* on day one.  
-> Turns out I ended up debugging distributed systems instead.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 
----
-
-### 🛠️ Languages & Tools
-
-<p align="left">
-  <a href="https://www.gnu.org/software/bash/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" width="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="40"/>
-  </a>
-  <a href="https://www.python.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  </a>
-  <a href="https://www.djangoproject.com/" target="_blank">
-    <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
-  </a>
-  <a href="https://www.mongodb.com/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" width="40"/>
-  </a>
-  <a href="https://pytorch.org/" target="_blank">
-    <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" width="40"/>
-  </a>
-</p>
-
----
+<sub>Got into tech to build a League of Legends killer. Ended up debugging distributed systems instead.</sub>
